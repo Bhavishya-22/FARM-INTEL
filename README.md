@@ -1,8 +1,13 @@
-# Harvest Hub
+# FARM INTEL
 
-Harvest Hub is a comprehensive smart crop recommendation application designed to help farmers make informed decisions about crop selection based on their soil type and seasonal conditions. The application provides personalized crop recommendations with detailed agricultural insights, financial projections, and sustainable farming practices.
+FARM INTEL is a comprehensive smart crop recommendation application designed to help farmers make informed decisions about crop selection based on their soil type and seasonal conditions. The application provides personalized crop recommendations with detailed agricultural insights, financial projections, and sustainable farming practices.
 
 ## Features
+
+### 🔐 Authentication
+- **User Login/Signup**: Secure authentication system with username and password
+- **Temporary Database**: User credentials stored in CSV file for demo purposes
+- **Session Management**: Persistent login sessions using localStorage
 
 ### 🌾 Smart Crop Recommendations
 - **Personalized Suggestions**: Get tailored crop recommendations based on soil type and season
@@ -39,7 +44,7 @@ Harvest Hub is a comprehensive smart crop recommendation application designed to
 1. Clone the repository:
    ```sh
    git clone <YOUR_GIT_URL>
-   cd harvest-hub-dt
+   cd farm-intel
    ```
 
 2. Install dependencies:
@@ -90,7 +95,7 @@ The application will automatically reload when you make changes to the code.
 ## Project Structure
 
 ```
-HarvestHub/
+FARMINTEL/
 ├── src/
 │   ├── components/     # React components
 │   │   ├── ui/                # Reusable UI components (shadcn/ui)
@@ -107,11 +112,16 @@ HarvestHub/
 │   ├── pages/          # Page components
 │   │   ├── Index.tsx          # Main page
 │   │   ├── CropDetails.tsx    # Detailed crop information page
+│   │   ├── Login.tsx          # User login page
+│   │   ├── Signup.tsx         # User registration page
 │   │   └── NotFound.tsx       # 404 error page
+│   ├── contexts/       # React contexts
+│   │   └── AuthContext.tsx    # Authentication context
 │   ├── hooks/          # Custom React hooks
 │   ├── lib/            # Utility functions
 │   └── assets/         # Static assets
 ├── public/             # Public assets
+│   └── users.csv       # User database (CSV)
 └── package.json       # Project dependencies and scripts
 ```
 

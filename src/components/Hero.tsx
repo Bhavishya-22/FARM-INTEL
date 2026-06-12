@@ -44,7 +44,7 @@ export const Hero = ({ onRecommendationsUpdate }: HeroProps) => {
           <div className="flex items-center justify-center gap-3 mb-6 animate-float">
             <Sprout className="w-12 h-12 text-accent" />
             <h1 className="text-5xl md:text-7xl font-bold text-white">
-              HarvestHub
+              FARM INTEL
             </h1>
           </div>
           
