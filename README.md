@@ -1,6 +1,10 @@
 # FARM INTEL
 
-FARM INTEL is a comprehensive smart crop recommendation application designed to help farmers make informed decisions about crop selection based on their soil type and seasonal conditions. The application provides personalized crop recommendations with detailed agricultural insights, financial projections, and sustainable farming practices.
+Smart farming made simple.
+
+FARM-INTEL is a web-based agricultural platform that helps farmers make better decisions about what to grow, how much resources may be required, and what kind of yield can be expected based on soil and seasonal conditions.
+
+The goal of the project is to bring useful agricultural insights into one simple and interactive platform, making data-driven farming easier to understand and use.
 
 ## Features
 
@@ -139,6 +143,8 @@ FARMINTEL/
 - **Bog Crops**: Cranberries, Blueberries, Sphagnum moss
 
 ## Contributing
+Contributions, suggestions, and improvements are welcome.
+If you have an idea that could make FARM-INTEL more useful for farmers, feel free to open an issue or submit a pull request.
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
