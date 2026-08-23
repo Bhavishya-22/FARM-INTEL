@@ -155,3 +155,8 @@ If you have an idea that could make FARM-INTEL more useful for farmers, feel fre
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Author
+
+**P. Bhavishya Laxmi Sarvani**
+B.Tech CSE — Artificial Intelligence & Machine Learning
